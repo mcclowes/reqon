@@ -65,7 +65,7 @@
   "license": "ISC",
   "dependencies": {
     "@apidevtools/swagger-parser": "^12.1.0",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "dotenv": "^17.2.3",
     "vague-lang": "^3.4.3",
     "zod": "^4.2.1"
@@ -90,13 +90,13 @@
     "@eslint/js": "^9.17.0",
     "@types/node": "^25.0.3",
     "@vitest/coverage-v8": "^4.0.16",
-    "better-sqlite3": "^13.0.3",
-    "eslint": "^10.13.0",
+    "better-sqlite3": "^13.2.0",
+    "eslint": "^10.17.0",
     "pg": "^8.22.0",
-    "prettier": "^3.4.2",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.72.1",
-    "undici": "^8.12.3",
+    "typescript-eslint": "^8.79.0",
+    "undici": "^8.14.1",
     "vitest": "^4.0.15"
   },
   "allowScripts": {
